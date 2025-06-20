@@ -1,0 +1,5 @@
+# Sea Scavenger
+
+_Sea Scavenger_ is a game that was created by Code for Tucson (a Brigade of the Code for America Brigade Network, which was disbanded in 2023). _Sea Scavenger_ is a web-based game created for [The Opportunity Project](https://opportunity.census.gov) in 2020. (Note that the web link may not work. It appears that The Opportunity Project domain was taken down by the Trump Administration in June 2025.) The objective of the game is to highlight the issue of ocean plastics pollution, utilizing an open dataset collected and curated by the US State Department. The team created a playable prototype in 2020, but there was a lot of work that still needed to be done to complete the game.
+
+For the 2025 IndieCade Climate Jam, the original game is being reworked and completed. Because _Sea Scavenger_ was created before the 2025 Jam, it is not eligible for judging, but the Climate Jam seemed the perfect opportunity to update this game. This wiki documents the update process for _Sea Scavenger_.
