@@ -36,13 +36,17 @@ Currently no music or sound.
 
 **Milestone 1:** Playable prototype released for TOP Natural Environment Sprint 1 - 2000
 
-**Milestone 2:** Datasets complete - 6/26/2025
+**Iteration 1:** Datasets complete - 10/14/2025
 
-**Milestone 3:** Image libraries complete -  7/10/2025
+**Iteration 2:** Add pollution sites highlighting on map - 11/14/2025
 
-**Milestone 4:** Gameplay refinement complete - 7/17/2025
+**Iteration 3:** Image libraries complete -  12/14/2025
 
-**Launch Day:** 7/18/2025
+**Iteration 4:** Interface visual refresh - 1/14/2026
+
+**Iteration 5:** Refine game play - 2/14/2026
+
+**Launch Day:** 2/28/2026
 
 
 
